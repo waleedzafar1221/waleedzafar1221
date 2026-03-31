@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+# Hi 👋, I'm Waleed Zafar<br><br>🚀 Software Engineer at PITB (Punjab Information Technology Board)  <br>💻 Specialized in .NET, MySQL, and SQL Server for large-scale systems  <br>🎓 BS Computer Science graduate from University of Central Punjab  <br><br>---<br><br>## 💡 Professional Summary<br>I am a passionate Software Engineer with strong expertise in backend development, database engineering, and building scalable enterprise systems.  <br><br>Currently working at PITB, where I contribute to large-scale, production-level applications using .NET technologies and relational databases.  <br><br>I have a deep interest in system design, logical frameworks, and building efficient data-driven solutions.<br><br>---<br><br>## 🛠 Tech Stack<br>- 💻 Languages: C/C++, JavaScript, Rust, Python  <br>- ⚙️ Backend: .NET, Node.js, Express  <br>- 🌐 Frontend: React  <br>- 🗄 Databases: MySQL, SQL Server, MongoDB, Oracle  <br>- 🔧 Tools: Git, GitHub, Linux, Bash, AWS  <br><br>---<br><br>## 🚀 Key Projects<br><br>### 🔹 Triadic SQL Database Engine (Final Year Project)<br>- Built a custom SQL database engine based on **Triadic Logic (Charles Peirce)**<br>- Developed:<br>  - React-based code editor  <br>  - SQL compiler  <br>  - Rust-powered data engine  <br>  - API server for communication  <br>- Focused on improving data integrity and logical query processing  <br><br>### 🔹 Programming Language based on Triadic Logic<br>- Designed and implemented a custom language using C/C++  <br>- Introduced multi-valued logical operations beyond traditional binary logic  <br><br>### 🔹 Automatic Parking Management System<br>- Built using C++ & Arduino  <br>- Real-time parking detection and smart navigation system  <br><br>### 🔹 Mobile Food Ordering App<br>- Developed using Flutter & Kotlin  <br>- Real-time order tracking and cloud integration  <br><br>---<br><br>## 💼 Experience<br><br>### 🏢 Software Engineer — PITB<br>- Working on large-scale government systems  <br>- Building and maintaining enterprise applications using .NET  <br>- Managing complex database operations with SQL Server & MySQL  <br><br>### 🏢 Software Engineer Intern — Carte Blanche<br>- Implemented Triadic Logic in real-world systems  <br>- Built compiler components and backend services  <br>- Improved query accuracy and computational efficiency  <br><br>---<br><br>## 🎯 Interests<br>- System Design & Architecture  <br>- Database Engines & Query Optimization  <br>- Compiler Construction  <br>- Scalable Backend Systems  <br><br>---<br><br>## 📫 Connect With Me<br>- 🌐 Portfolio: https://waleedzafar.onrender.com  <br>- 💼 LinkedIn: https://www.linkedin.com/in/waleed-zafar-358ba92bb/  <br>- 💻 GitHub: https://github.com/waleedzafar4578  <br>- 📧 Email: waleed.zafar.office@gmail.com  
 
-<!--
-**waleedzafar1221/waleedzafar1221** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Waleed Zafar&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Waleed Zafar&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Waleed Zafar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Waleed Zafar&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+---
+[![](https://visitcount.itsvg.in/api?id=Waleed Zafar&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
